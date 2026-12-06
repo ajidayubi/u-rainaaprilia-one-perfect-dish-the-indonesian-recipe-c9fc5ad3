@@ -11,8 +11,8 @@ import os
 import sys
 
 TEXT = (
-    "Rawon Surabaya \u2014 East Java's black beef soup, dark as coffee from "
-    "keluak nuts, fragrant with lemongrass and galangal, the beef falling "
+    "Rawon Surabaya \u2014 East Java's black beef soup, black from keluak "
+    "nuts, fragrant with lemongrass and galangal, the beef falling "
     "apart on the spoon.\n"
     "\n"
     "For 4: 500 g beef shin in 4 cm cubes; 4 keluak nuts, flesh scooped "
@@ -20,7 +20,8 @@ TEXT = (
     "coriander, 1/2 tsp turmeric; 2 lemongrass stalks, 3 cm galangal, "
     "2 bay leaves, 2 kaffir lime leaves; 1.5 L water; salt and palm sugar.\n"
     "\n"
-    "Simmer the beef 45 minutes until tender; skim the foam. Grind the "
+    "Simmer the beef 45 minutes, until a fork slides in easily; skim "
+    "the foam. Grind the "
     "shallots, garlic, candlenuts, coriander, turmeric and keluak to a "
     "smooth paste; fry in 2 tbsp oil over medium heat for 5 minutes, "
     "until dark and fragrant. Stir the paste into the pot with the "
@@ -28,7 +29,7 @@ TEXT = (
     "broth turns deep black and glossy. Season with salt and a pinch of "
     "palm sugar.\n"
     "\n"
-    "Serve steaming over rice with bean sprouts, a salted egg and sambal. "
+    "Serve steaming over rice with bean sprouts, salted egg and sambal. "
     "The first spoonful is earthy, nutty, faintly smoky \u2014 a bowl that "
     "warms you from the inside out."
 )
